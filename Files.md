@@ -2,5 +2,9 @@
 
 ## GZ.bat
 
-GameZip
+as GameZip
+
 zips the code 
+
+## code/main.lua
+the main
